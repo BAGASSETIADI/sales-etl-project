@@ -1,0 +1,17 @@
+
+====================================
+DATA QUALITY REPORT
+====================================
+
+Original Rows       : 51,000
+Duplicate Records   : 967
+Missing Quantity    : 1,991
+Missing Price       : 1,021
+Invalid Customer ID : 511
+Invalid Product ID  : 512
+Negative Quantity   : 153
+Outlier Quantity    : 255
+
+Final Rows          : 48,437
+
+====================================

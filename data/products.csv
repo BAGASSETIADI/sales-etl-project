@@ -1,0 +1,201 @@
+product_id,product_name,category,brand,price,cost
+1,Workbook 1,Books,UD Wastuti,,530230
+2,Lamp 2,Home & Living,CV Kusmawati Pradana,137473.0,104167
+3,Mouse 3,Electronics,Perum Natsir,849978.0,609338
+4,Table 4,Home & Living,PD Utami Ardianto,1878904.0,959943
+5,Racket 5,Sports,CV Yuliarti Damanik,938735.0,567821
+6,Racket 6,Sports,UD Anggraini Anggraini (Persero) Tbk,79514.0,48100
+7,Dictionary 7,Books,PT Rajasa Tbk,297324.0,236093
+8,Racket 8,Sports,UD Haryanto Rahimah Tbk,1502321.0,946584
+9,Headset 9,Electronics,CV Hardiansyah,,817918
+10,Yoga Mat 10,Sports,CV Kuswoyo Mansur (Persero) Tbk,727858.0,418319
+11,Monitor 11,Electronics,CV Prasetyo Mardhiyah (Persero) Tbk,642110.0,365591
+12,Workbook 12,Books,PT Prastuti (Persero) Tbk,1045779.0,661834
+13,Dictionary 13,Books,Perum Nasyiah Tbk,527472.0,379535
+14,Chair 14,Home & Living,UD Tarihoran Haryanto Tbk,1698634.0,996400
+15,Workbook 15,Books,Perum Dongoran Narpati Tbk,1065913.0,736630
+16,Headset 16,Electronics,UD Jailani (Persero) Tbk,180874.0,106149
+17,Racket 17,Sports,UD Saefullah (Persero) Tbk,450816.0,333765
+18,Workbook 18,Books,UD Winarno,1408505.0,770302
+19,Table 19,Home & Living,Perum Mandasari Tbk,278020.0,200514
+20,T-Shirt 20,Fashion,PT Pertiwi Waluyo (Persero) Tbk,228555.0,176240
+21,Keyboard 21,Electronics,PD Usamah Mardhiyah,1088490.0,893073
+22,Lipstick 22,Beauty,PD Kusumo Utama,1287320.0,856781
+23,Perfume 23,Beauty,CV Pradipta,1065955.0,681176
+24,Lipstick 24,Beauty,PT Sitorus Wibisono,30461.0,17222
+25,Mouse 25,Electronics,Perum Wibowo Tbk,891123.0,451308
+26,Racket 26,Sports,UD Suwarno (Persero) Tbk,479133.0,331042
+27,Table 27,Home & Living,PD Nurdiyanti Rahayu Tbk,806785.0,530525
+28,Dictionary 28,Books,CV Nababan Tbk,985826.0,631895
+29,Serum 29,Beauty,PT Mayasari Tbk,834173.0,450181
+30,Racket 30,Sports,UD Samosir,801513.0,457354
+31,Keyboard 31,Electronics,PT Pertiwi Laksita Tbk,1332071.0,909574
+32,Monitor 32,Electronics,UD Nababan,394510.0,266129
+33,Chair 33,Home & Living,Perum Lailasari (Persero) Tbk,683889.0,503103
+34,Workbook 34,Books,Perum Rahayu Usamah,821473.0,414877
+35,Dictionary 35,Books,PT Nasyidah,885603.0,656403
+36,Racket 36,Sports,Perum Safitri,119672.0,92919
+37,Lamp 37,Home & Living,UD Zulkarnain,1028121.0,691651
+38,Workbook 38,Books,PT Mansur Aryani,563161.0,408623
+39,T-Shirt 39,Fashion,CV Wahyuni Suartini Tbk,1105316.0,738468
+40,Yoga Mat 40,Sports,Perum Hasanah Saefullah,24641.0,18343
+41,Serum 41,Beauty,CV Namaga,291134.0,179357
+42,Racket 42,Sports,UD Budiyanto,979020.0,717181
+43,Serum 43,Beauty,PD Lestari Tbk,173522.0,92169
+44,Dictionary 44,Books,CV Rahmawati,1572109.0,970668
+45,Snack 45,Food & Beverage,PT Hutapea Safitri Tbk,1475971.0,891323
+46,Perfume 46,Beauty,PD Prasetya Utama (Persero) Tbk,624978.0,422584
+47,Lipstick 47,Beauty,PT Salahudin (Persero) Tbk,1082453.0,699395
+48,Lipstick 48,Beauty,PD Widiastuti,1127970.0,800331
+49,Perfume 49,Beauty,PD Adriansyah Tbk,350143.0,242161
+50,Serum 50,Beauty,UD Hariyah Tbk,1610890.0,840165
+51,Novel 51,Books,PT Habibi Maryadi Tbk,,424734
+52,Workbook 52,Books,CV Hutasoit Hidayanto (Persero) Tbk,480279.0,266469
+53,Shoes 53,Fashion,PT Melani Tbk,497439.0,299184
+54,Serum 54,Beauty,PD Putra,1167310.0,612847
+55,Racket 55,Sports,UD Kuswoyo (Persero) Tbk,45394.0,28010
+56,Lamp 56,Home & Living,Perum Wasita Usada (Persero) Tbk,1226247.0,743592
+57,Jacket 57,Fashion,PD Agustina Saragih (Persero) Tbk,100584.0,60063
+58,Dictionary 58,Books,CV Mangunsong,243449.0,144536
+59,Yoga Mat 59,Sports,PD Hasanah Irawan,1361905.0,990606
+60,Workbook 60,Books,Perum Wahyuni,1410677.0,867286
+61,Snack 61,Food & Beverage,Perum Hutapea (Persero) Tbk,1171405.0,620939
+62,Serum 62,Beauty,UD Hutasoit,359760.0,271281
+63,Headset 63,Electronics,PT Sinaga Tarihoran (Persero) Tbk,621901.0,477185
+64,Chair 64,Home & Living,PT Januar,246873.0,130736
+65,Coffee 65,Food & Beverage,PT Hassanah Nasyiah Tbk,748550.0,512194
+66,Snack 66,Food & Beverage,CV Kuswoyo Sudiati Tbk,507326.0,374639
+67,Lamp 67,Home & Living,UD Mandasari Tbk,1273877.0,832470
+68,Lipstick 68,Beauty,UD Anggriawan (Persero) Tbk,1416926.0,849230
+69,Coffee 69,Food & Beverage,UD Wulandari Yulianti,68525.0,49103
+70,Keyboard 70,Electronics,UD Sihombing (Persero) Tbk,498729.0,301648
+71,Tea 71,Food & Beverage,PT Waskita Winarsih,796743.0,410033
+72,Jacket 72,Fashion,PD Hastuti,751304.0,604095
+73,Mouse 73,Electronics,CV Wibowo Putra (Persero) Tbk,1701818.0,950823
+74,Serum 74,Beauty,PT Ardianto,278894.0,152984
+75,Jeans 75,Fashion,CV Megantara Wacana (Persero) Tbk,678313.0,359509
+76,Tea 76,Food & Beverage,UD Laksmiwati Kuswoyo (Persero) Tbk,996583.0,564450
+77,Football 77,Sports,CV Pangestu Sihotang Tbk,594442.0,356834
+78,Lamp 78,Home & Living,Perum Hasanah,1404180.0,890366
+79,Headset 79,Electronics,PT Salahudin Nuraini Tbk,1537366.0,995578
+80,Coffee 80,Food & Beverage,Perum Samosir Puspita Tbk,1621635.0,977518
+81,T-Shirt 81,Fashion,PD Puspasari Puspasari (Persero) Tbk,500762.0,283774
+82,Dictionary 82,Books,PD Anggriawan Tbk,293238.0,208340
+83,Lipstick 83,Beauty,UD Saragih,573846.0,416728
+84,Mouse 84,Electronics,CV Budiyanto Firgantoro,1617205.0,989945
+85,Serum 85,Beauty,CV Permata Rahmawati,1279220.0,938008
+86,Jacket 86,Fashion,UD Nasyiah Usada,1341393.0,879074
+87,Lamp 87,Home & Living,PD Hakim,186870.0,152325
+88,Jacket 88,Fashion,PD Safitri Adriansyah (Persero) Tbk,524751.0,335087
+89,Shoes 89,Fashion,CV Habibi,596166.0,436327
+90,Laptop 90,Electronics,PD Sirait (Persero) Tbk,451552.0,325891
+91,Yoga Mat 91,Sports,UD Mayasari Pudjiastuti Tbk,946489.0,617592
+92,Lamp 92,Home & Living,CV Nuraini Suwarno,1320911.0,717576
+93,Yoga Mat 93,Sports,UD Nugroho Marbun,1077646.0,881571
+94,Workbook 94,Books,Perum Najmudin,599618.0,339035
+95,Shoes 95,Fashion,PD Waluyo (Persero) Tbk,738992.0,409957
+96,Mouse 96,Electronics,PT Pratiwi (Persero) Tbk,1731608.0,939165
+97,Monitor 97,Electronics,Perum Puspasari Yolanda,897288.0,469437
+98,Monitor 98,Electronics,UD Yulianti Widodo,386686.0,286295
+99,Keyboard 99,Electronics,UD Pertiwi Tbk,426962.0,227935
+100,Mouse 100,Electronics,PT Safitri (Persero) Tbk,406455.0,249474
+101,Tea 101,Food & Beverage,UD Maulana Pradipta (Persero) Tbk,78791.0,59211
+102,Snack 102,Food & Beverage,UD Iswahyudi (Persero) Tbk,1269304.0,649109
+103,Racket 103,Sports,UD Lazuardi Maryadi (Persero) Tbk,490600.0,364775
+104,Tea 104,Food & Beverage,PD Damanik (Persero) Tbk,1471268.0,775285
+105,Coffee 105,Food & Beverage,UD Wahyuni Susanti Tbk,297525.0,218635
+106,Novel 106,Books,Perum Hutagalung (Persero) Tbk,1217968.0,663900
+107,Mouse 107,Electronics,PT Sihombing,35343.0,27030
+108,Yoga Mat 108,Sports,UD Suryono,168866.0,123043
+109,Mouse 109,Electronics,CV Widodo Uwais (Persero) Tbk,45439.0,33033
+110,Lipstick 110,Beauty,UD Sihombing,778254.0,501201
+111,Lamp 111,Home & Living,PT Farida Tbk,241033.0,138823
+112,Racket 112,Sports,UD Wahyuni,764760.0,392940
+113,Monitor 113,Electronics,PT Adriansyah,1398873.0,907479
+114,Tea 114,Food & Beverage,CV Hasanah Laksmiwati,1095976.0,649287
+115,Tea 115,Food & Beverage,PD Rahimah (Persero) Tbk,520456.0,271224
+116,Mouse 116,Electronics,PT Sitorus Saptono (Persero) Tbk,516586.0,301497
+117,T-Shirt 117,Fashion,CV Aryani,179781.0,92042
+118,Jacket 118,Fashion,CV Sihombing Tbk,1299668.0,780405
+119,Tea 119,Food & Beverage,PD Pradipta (Persero) Tbk,1376565.0,865705
+120,T-Shirt 120,Fashion,Perum Permadi,336200.0,237315
+121,Coffee 121,Food & Beverage,PT Suryatmi Zulkarnain,76709.0,58933
+122,Lipstick 122,Beauty,Perum Yuniar,159336.0,81409
+123,Snack 123,Food & Beverage,Perum Handayani,1539968.0,858821
+124,Coffee 124,Food & Beverage,Perum Hutapea (Persero) Tbk,164592.0,105280
+125,Jacket 125,Fashion,CV Manullang Prabowo Tbk,1293837.0,704070
+126,Serum 126,Beauty,CV Dabukke (Persero) Tbk,1399548.0,933879
+127,Yoga Mat 127,Sports,Perum Safitri,857642.0,443677
+128,Perfume 128,Beauty,CV Wibisono Tbk,,935995
+129,Chair 129,Home & Living,PT Dongoran (Persero) Tbk,1705865.0,882097
+130,Lamp 130,Home & Living,PD Hariyah Sihombing,1172453.0,734549
+131,Tea 131,Food & Beverage,UD Purnawati,570438.0,444026
+132,Snack 132,Food & Beverage,CV Haryanto,1873121.0,991168
+133,Serum 133,Beauty,PD Saragih (Persero) Tbk,617564.0,415083
+134,Novel 134,Books,UD Nuraini,1087315.0,572899
+135,Football 135,Sports,PD Lazuardi Namaga (Persero) Tbk,1458019.0,836927
+136,Chair 136,Home & Living,UD Hardiansyah (Persero) Tbk,587243.0,365968
+137,Mouse 137,Electronics,PD Haryanto,251580.0,173107
+138,Headset 138,Electronics,PD Samosir Kusmawati,1452760.0,829924
+139,Racket 139,Sports,PT Farida Sudiati,1309885.0,805082
+140,Table 140,Home & Living,Perum Waluyo,1556408.0,969298
+141,Chair 141,Home & Living,CV Wijayanti,427944.0,269423
+142,Chair 142,Home & Living,PD Januar Wijaya,801652.0,483295
+143,Mouse 143,Electronics,PD Hardiansyah,149403.0,114574
+144,Laptop 144,Electronics,UD Nugroho Tbk,219366.0,135017
+145,Novel 145,Books,UD Suartini Fujiati,451952.0,257155
+146,Lamp 146,Home & Living,Perum Maryati Tbk,823503.0,446132
+147,Lamp 147,Home & Living,PD Wulandari Winarsih,108350.0,62425
+148,Monitor 148,Electronics,Perum Napitupulu Tbk,1123800.0,906593
+149,Tea 149,Food & Beverage,CV Wacana,,315500
+150,Snack 150,Food & Beverage,Perum Laksmiwati (Persero) Tbk,1363629.0,987831
+151,Shoes 151,Fashion,Perum Wijayanti Mandala Tbk,198084.0,118599
+152,Workbook 152,Books,CV Sirait Tbk,481111.0,274051
+153,Shoes 153,Fashion,Perum Utama,1490486.0,780932
+154,Coffee 154,Food & Beverage,PD Novitasari Utama,676678.0,527987
+155,Jacket 155,Fashion,Perum Wijayanti Agustina,1528904.0,959292
+156,Yoga Mat 156,Sports,PT Pudjiastuti Mustofa (Persero) Tbk,387597.0,276891
+157,Dictionary 157,Books,CV Wahyudin,266990.0,200618
+158,Lipstick 158,Beauty,Perum Napitupulu,219582.0,166923
+159,Football 159,Sports,Perum Oktaviani Budiyanto,706370.0,405191
+160,Table 160,Home & Living,CV Hariyah Wasita Tbk,1198701.0,629816
+161,Football 161,Sports,PT Hastuti,1305944.0,962916
+162,Chair 162,Home & Living,CV Firgantoro (Persero) Tbk,1200882.0,735987
+163,Jacket 163,Fashion,Perum Sihombing Tbk,450728.0,313978
+164,Football 164,Sports,Perum Uwais Putra,527836.0,329535
+165,Dictionary 165,Books,CV Aryani Mardhiyah (Persero) Tbk,912369.0,543279
+166,Serum 166,Beauty,PT Siregar Laksmiwati,462274.0,294124
+167,Coffee 167,Food & Beverage,PT Kusumo Hidayanto Tbk,39320.0,20825
+168,Workbook 168,Books,PD Prabowo,735730.0,405861
+169,Table 169,Home & Living,CV Maulana,143347.0,84838
+170,Tea 170,Food & Beverage,PT Latupono Laksmiwati,381953.0,208670
+171,Racket 171,Sports,PT Utama Widodo,475554.0,279881
+172,Jeans 172,Fashion,UD Melani,781946.0,457887
+173,Jacket 173,Fashion,Perum Puspita Tbk,1561182.0,930280
+174,Lipstick 174,Beauty,PT Zulaika Tbk,359962.0,254497
+175,Racket 175,Sports,CV Anggraini Wibowo Tbk,738036.0,507198
+176,Jacket 176,Fashion,CV Prakasa Wijaya (Persero) Tbk,1436921.0,966352
+177,T-Shirt 177,Fashion,Perum Irawan,567333.0,448683
+178,Racket 178,Sports,Perum Haryanti,733703.0,579100
+179,Snack 179,Food & Beverage,CV Jailani Prakasa Tbk,183725.0,150321
+180,Perfume 180,Beauty,Perum Mulyani,1495988.0,770351
+181,Shoes 181,Fashion,Perum Anggriawan Hutasoit,166825.0,132710
+182,Tea 182,Food & Beverage,PT Winarsih,294805.0,238973
+183,Dictionary 183,Books,PD Latupono Situmorang,616094.0,341145
+184,Lamp 184,Home & Living,CV Yulianti Puspita Tbk,598452.0,431761
+185,Jeans 185,Fashion,CV Wahyudin Prasasta (Persero) Tbk,1262570.0,710842
+186,Jeans 186,Fashion,CV Wasita Tbk,355017.0,190733
+187,Table 187,Home & Living,UD Wulandari Pradana (Persero) Tbk,1279288.0,706338
+188,T-Shirt 188,Fashion,PD Farida,694368.0,462423
+189,Perfume 189,Beauty,UD Suwarno Wulandari (Persero) Tbk,478722.0,281800
+190,Headset 190,Electronics,CV Suryatmi Tampubolon Tbk,,366140
+191,T-Shirt 191,Fashion,PT Wijaya Mulyani (Persero) Tbk,420371.0,243869
+192,Coffee 192,Food & Beverage,PD Firgantoro,79025.0,55727
+193,Novel 193,Books,UD Purnawati Oktaviani,1410662.0,748588
+194,Laptop 194,Electronics,PD Wacana (Persero) Tbk,367368.0,195367
+195,Mouse 195,Electronics,CV Yolanda,1046771.0,830102
+196,Table 196,Home & Living,CV Firmansyah Tbk,945035.0,546201
+197,Keyboard 197,Electronics,CV Natsir,759987.0,574476
+198,Yoga Mat 198,Sports,PD Hariyah,728680.0,447420
+199,Racket 199,Sports,PT Tampubolon,1142837.0,947038
+200,Snack 200,Food & Beverage,PT Prayoga Mulyani Tbk,203189.0,125065
