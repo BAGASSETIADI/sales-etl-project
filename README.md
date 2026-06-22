@@ -1,5 +1,11 @@
 # Sales Data ETL Pipeline & Data Warehouse
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![SQL](https://img.shields.io/badge/SQL-BigQuery-green)
+![ETL](https://img.shields.io/badge/Project-ETL-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+
 ## Project Overview
 
 This project demonstrates an end-to-end Data Engineering and Business Intelligence workflow using Python, Google BigQuery, SQL, and Looker Studio.
@@ -277,6 +283,11 @@ GROUP BY c.city;
 | Duplicate Records Removed |  1,000 |
 | Invalid IDs Removed       |  1,000 |
 
+## Business Impact
+
+This project demonstrates how organizations can transform raw transactional data into reliable business insights through a structured ETL process and dimensional data warehouse design.
+
+The resulting analytics layer enables stakeholders to monitor sales performance, customer behavior, product performance, and data quality metrics for better decision-making.
 ---
 
 ## Skills Demonstrated
@@ -297,6 +308,8 @@ GROUP BY c.city;
 ## Author
 
 Bagas Setiadi
+
+Data Analyst | Business Intelligence | Data Engineering Enthusiast
 
 - LinkedIn: https://linkedin.com/in/bagas-setiadi
 - Portfolio: https://bagas54.my.id
